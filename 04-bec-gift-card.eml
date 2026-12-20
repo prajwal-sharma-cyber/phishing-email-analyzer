@@ -1,0 +1,16 @@
+From: "CEO Office" <ceo-office@company-mail.example>
+Reply-To: exec.assistant@personal-mail.example
+To: finance@company.example
+Subject: Urgent - gift cards for client appreciation
+Date: Mon, 21 Dec 2026 09:14:00 +1100
+Content-Type: text/plain; charset="utf-8"
+Authentication-Results: mx.company.example; spf=fail; dkim=none; dmarc=fail
+
+Hi,
+
+I am in a meeting and need you to buy $500 in gift cards for client
+appreciation today. Please scratch the backs and send me photos of the
+codes. Keep this confidential for now - it is a surprise.
+
+Thanks,
+CEO
