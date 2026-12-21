@@ -19,6 +19,8 @@ Standard library only. Nothing in the email is opened, clicked or executed.
 
 Each finding adds points. **0-3 CLEAN, 4-7 SUSPICIOUS, 8+ MALICIOUS.**
 
+QR-code phishing ("quishing") sample: `05-qr-code-phish.eml`, with a manual triage checklist in [docs/qr-phishing-triage.md](docs/qr-phishing-triage.md). The analyser scores the headers, sender and language around the QR code; it does not decode QR images yet.
+
 ## Quick start
 
 ```bash
