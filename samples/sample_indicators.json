@@ -1,0 +1,6 @@
+{
+  "email": ["security-alert@example.test"],
+  "url": ["https://login.example.test/verify"],
+  "domain": ["login.example.test"],
+  "ipv4": ["192.0.2.99"]
+}

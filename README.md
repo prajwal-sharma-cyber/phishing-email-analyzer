@@ -69,12 +69,23 @@ phishing-email-analyzer/
 └── requirements.txt    (standard library only)
 ```
 
+## STIX 2.1 export
+
+Indicators from an analysed email can be exported as a STIX 2.1 bundle for a
+SIEM or threat-intel platform, with stable IDs so re-exports do not create
+duplicates:
+
+```bash
+python src/stix_export.py samples/sample_indicators.json > bundle.json
+```
+
+Details: [docs/stix-export.md](docs/stix-export.md).
+
 ## Ideas to extend it
 
 - Look up attachment hashes with the VirusTotal API (free key)
 - Parse `.msg` files with the `extract-msg` package
 - Extract QR codes from images ("quishing")
-- Output a STIX bundle of indicators
 
 ## Disclaimer
 
