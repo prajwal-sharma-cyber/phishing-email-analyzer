@@ -6,6 +6,23 @@ A command-line tool that does the first ten minutes of a SOC analyst's phishing 
 
 Standard library only. Nothing in the email is opened, clicked or executed.
 
+## How to access this project
+
+**Who it's for:** SOC/IT support analysts triaging reported phishing, and staff who want to understand why an email looks suspicious. Relevant ATT&CK technique: T1566 Phishing.
+
+**You need:** Python 3.10+; standard library only.
+
+1. Open the repository on GitHub and read this README top to bottom — the sample output below shows what you should see.
+2. Clone it and run the included synthetic sample (no real data needed):
+
+```bash
+git clone https://github.com/prajwal-sharma-cyber/phishing-email-analyzer.git
+cd phishing-email-analyzer
+python src/email_analyzer.py samples/02-credential-phish.eml
+```
+
+3. Compare your terminal output with **Sample output** below, then explore the linked `docs/` guides and run the tests (`python -m pytest -q` where tests are included).
+
 ## What it checks
 
 | Area | Checks |
