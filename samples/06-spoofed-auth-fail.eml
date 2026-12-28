@@ -1,0 +1,8 @@
+From: "Example Bank Security" <alerts@example.com>
+To: analyst@example.org
+Subject: Urgent: verify your account now
+Authentication-Results: mx.example.org; spf=fail smtp.mailfrom=evil-example.invalid; dkim=fail header.d=evil-example.invalid; dmarc=fail header.from=example.com
+Content-Type: text/plain; charset="utf-8"
+
+Synthetic sample only. This message claims to be from example.com but
+SPF, DKIM and DMARC all fail - treat as spoofed and do not click anything.

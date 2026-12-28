@@ -98,6 +98,23 @@ python src/stix_export.py samples/sample_indicators.json > bundle.json
 
 Details: [docs/stix-export.md](docs/stix-export.md).
 
+## SPF / DKIM / DMARC verdicts
+
+Parse the `Authentication-Results` header into a spoofing verdict with
+From-domain alignment:
+
+```bash
+python3 src/auth_results.py samples/06-spoofed-auth-fail.eml
+```
+
+Sample output:
+
+```json
+{"checks": {"spf": "fail", "dkim": "fail", "dmarc": "fail"}, "verdict": "SPOOF_LIKELY", "risk": "HIGH"}
+```
+
+See [docs/auth-results.md](docs/auth-results.md).
+
 ## Ideas to extend it
 
 - Look up attachment hashes with the VirusTotal API (free key)
