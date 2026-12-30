@@ -124,3 +124,9 @@ See [docs/auth-results.md](docs/auth-results.md).
 ## Disclaimer
 
 Sample emails are fictional and use reserved `.example` domains and RFC 5737 IP addresses. Attachments in the samples are harmless text with risky-looking names.
+
+## URL risk scoring (new)
+`src/url_risk.py` scores URL strings offline (never fetches them):
+IP-literal hosts, punycode, credentials-in-URL, brand-in-subdomain and
+bait words, for MITRE T1566 triage. Run `python3 src/url_risk.py`.
+See [docs/url-risk.md](docs/url-risk.md).
