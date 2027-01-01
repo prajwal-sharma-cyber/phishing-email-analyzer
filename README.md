@@ -130,3 +130,10 @@ Sample emails are fictional and use reserved `.example` domains and RFC 5737 IP 
 IP-literal hosts, punycode, credentials-in-URL, brand-in-subdomain and
 bait words, for MITRE T1566 triage. Run `python3 src/url_risk.py`.
 See [docs/url-risk.md](docs/url-risk.md).
+
+## Attachment-risk scoring (new)
+`src/attachment_risk.py` scores attachment filenames offline (double
+extensions, executables, macro Office files, archives) for MITRE T1566.001
+triage — it never opens the file. Run
+`python3 src/attachment_risk.py invoice.pdf.exe`. See
+[docs/attachment-risk.md](docs/attachment-risk.md).
